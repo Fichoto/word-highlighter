@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Word Highlighter</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <h1>Word Highlighter</h1>
+
+    <label class="row">
+      <input type="checkbox" id="enabled" />
+      Highlighting on
+    </label>
+
+    <form id="add-form">
+      <input type="text" id="word-input" placeholder="Word or phrase" maxlength="40" autofocus />
+      <button type="submit">Add</button>
+    </form>
+    <p id="error"></p>
+
+    <ul id="word-list"></ul>
+    <p id="empty">No words added yet.</p>
+
+    <label class="row">
+      Color:
+      <select id="color">
+        <option value="yellow">Yellow</option>
+        <option value="green">Green</option>
+        <option value="pink">Pink</option>
+        <option value="blue">Blue</option>
+      </select>
+    </label>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

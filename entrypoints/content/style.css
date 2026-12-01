@@ -1,0 +1,19 @@
+::highlight(word-highlighter-yellow) {
+  background-color: #ffe14d;
+  color: black;
+}
+
+::highlight(word-highlighter-green) {
+  background-color: #8ee88e;
+  color: black;
+}
+
+::highlight(word-highlighter-pink) {
+  background-color: #ff9ecb;
+  color: black;
+}
+
+::highlight(word-highlighter-blue) {
+  background-color: #8fd0ff;
+  color: black;
+}
